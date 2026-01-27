@@ -1,0 +1,70 @@
+{
+    "name": "datav-project",
+    "version": "0.1.0",
+    "private": true,
+    "scripts": {
+        "serve": "vue-cli-service serve --mode proto",
+        "serveLarge": "vue-cli-service serve --mode largeScreen",
+        "build": "vue-cli-service build --mode proto",
+        "buildLarge": "vue-cli-service build --mode largeScreen",
+        "lib:rotation": "vue-cli-service build --target lib ./src/package/index.js --name myLib --dest myLib",
+        "lint": "vue-cli-service lint"
+    },
+    "dependencies": {
+        "@jiaminghi/data-view": "^2.10.0",
+        "ant-design-vue": "^1.7.8",
+        "axios": "^0.19.0",
+        "core-js": "^3.6.5",
+        "dsbridge": "^3.1.4",
+        "echarts": "^4.1.0",
+        "echarts-gl": "^1.1.0",
+        "highcharts": "^9.3.3",
+        "highlight.js": "^11.10.0",
+        "jquery": "^3.6.3",
+        "jszip": "^3.10.1",
+        "lamejs": "^1.2.1",
+        "mammoth": "^1.9.0",
+        "pdfjs-dist": "^2.0.943",
+        "v-scale-screen": "^1.0.2",
+        "v-viewer": "^1.5.0",
+        "video.js": "^8.0.4",
+        "viewerjs": "^1.11.6",
+        "vue": "^2.6.11",
+        "vue-circleprogressbar": "^1.4.0",
+        "vue-count-to": "^1.0.13",
+        "vue-router": "^3.5.3",
+        "xml2js": "^0.6.2"
+    },
+    "devDependencies": {
+        "@babel/plugin-proposal-optional-chaining": "^7.21.0",
+        "@vue/cli-plugin-babel": "~4.5.0",
+        "@vue/cli-plugin-eslint": "~4.5.0",
+        "@vue/cli-service": "~4.5.0",
+        "babel-eslint": "^10.1.0",
+        "eslint": "^6.7.2",
+        "eslint-plugin-vue": "^6.2.2",
+        "less": "^3.0.4",
+        "less-loader": "^4.1.0",
+        "postcss-px-to-viewport": "^1.1.1",
+        "vue-template-compiler": "^2.6.11"
+    },
+    "eslintConfig": {
+        "root": true,
+        "env": {
+            "node": true
+        },
+        "extends": [
+            "plugin:vue/essential",
+            "eslint:recommended"
+        ],
+        "parserOptions": {
+            "parser": "babel-eslint"
+        },
+        "rules": {}
+    },
+    "browserslist": [
+        "> 1%",
+        "last 2 versions",
+        "not dead"
+    ]
+}

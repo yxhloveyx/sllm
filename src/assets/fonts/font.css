@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'Tith';
+    src: url('./tith-regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'PangMenZhengDao';
+    src: url('./PangMenZhengDaoBiaoTiTi.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
